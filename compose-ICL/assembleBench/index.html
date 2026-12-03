@@ -10,11 +10,18 @@
     body { margin: 0; background: #fff; color: #111; font-family: "Lato", Verdana, Helvetica, sans-serif; font-size: 15px; line-height: 1.45; }
     main { max-width: 1240px; margin: 0 auto; padding: 40px 20px 64px; }
     h1 { font-size: 26px; font-weight: 700; margin: 0 0 32px; }
-    h2 { font-size: 17px; font-weight: 700; margin: 40px 0 14px; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 22px 18px; }
+    h2 { font-size: 17px; font-weight: 700; margin: 44px 0 6px; }
+    article { margin: 0; padding: 18px 0 4px; }
+    article p { margin: 0 0 8px; color: #111; }
+    /* the columns are as wide as the videos are (16:9 beside 4:3), so the three stand equally tall */
+    .row { display: grid; gap: 10px; }
+    .row.n3 { grid-template-columns: 16fr 12fr 12fr; }
+    .row.n2 { grid-template-columns: 16fr 12fr; max-width: 840px; }
+    .row.n1 { grid-template-columns: minmax(0, 480px); }
     figure { margin: 0; min-width: 0; }
-    video { display: block; width: 100%; height: auto; aspect-ratio: 854 / 480; background: #f2f2f2; }
-    figcaption { margin-top: 7px; color: #333; }
+    video { display: block; width: 100%; height: auto; background: #f2f2f2; }
+    figcaption { margin-top: 4px; color: #666; font-size: 13px; }
+    @media (max-width: 760px) { .row.n3, .row.n2 { grid-template-columns: 1fr; max-width: 480px; } }
   </style>
 </head>
 <body>
@@ -22,55 +29,308 @@
     <h1>Bimanual Assembly Tasks</h1>
     <section>
       <h2>Single-step</h2>
-      <div class="grid">
-      <figure><video src="videos/insert_gpu.mp4" poster="posters/insert_gpu.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Hold the motherboard by its I/O block and insert the graphics card into its slot.</figcaption></figure>
-      <figure><video src="videos/insert_ram.mp4" poster="posters/insert_ram.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Hold the motherboard by its I/O block and insert the memory module into its slot.</figcaption></figure>
-      <figure><video src="videos/peg_round.mp4" poster="posters/peg_round.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Hold the wooden block and insert the round peg into the hole with the red ring.</figcaption></figure>
-      <figure><video src="videos/peg_square.mp4" poster="posters/peg_square.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Hold the beam at its far end and insert the square peg into the mortise by the orange stripe.</figcaption></figure>
-      <figure><video src="videos/plug_2pin.mp4" poster="posters/plug_2pin.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Hold the power strip and push the two-pin plug into the socket by the orange stripe.</figcaption></figure>
-      <figure><video src="videos/plug_usb.mp4" poster="posters/plug_usb.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Hold the hub and plug the USB connector into the port with the pink dot.</figcaption></figure>
-      <figure><video src="videos/gear_on_shaft.mp4" poster="posters/gear_on_shaft.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Hold the motor housing and slide the gear onto its shaft.</figcaption></figure>
-      <figure><video src="videos/spool_on_spindle.mp4" poster="posters/spool_on_spindle.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Hold the spool rack at its far end and drop the tape spool onto the spindle second from the end of the rack.</figcaption></figure>
-      <figure><video src="videos/brick_on_plate.mp4" poster="posters/brick_on_plate.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Press the baseplate down and press the brick onto its purple studs.</figcaption></figure>
-      <figure><video src="videos/brick_stack.mp4" poster="posters/brick_stack.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Press the baseplate down and stack the small brick on one end of the green brick.</figcaption></figure>
-      <figure><video src="videos/lid_on_pot.mp4" poster="posters/lid_on_pot.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Hold the pan by its handle and put the lid on.</figcaption></figure>
-      <figure><video src="videos/cap_on_bottle.mp4" poster="posters/cap_on_bottle.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Hold the bottle and press the cap onto its neck.</figcaption></figure>
-      <figure><video src="videos/cartridge_into_dock.mp4" poster="posters/cartridge_into_dock.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Hold the console and slide the cartridge into its slot until it stops.</figcaption></figure>
-      <figure><video src="videos/drawer_into_frame.mp4" poster="posters/drawer_into_frame.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Hold the little cabinet and push the drawer into it by its pull tab.</figcaption></figure>
-      <figure><video src="videos/wrench_into_cradle.mp4" poster="posters/wrench_into_cradle.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Press the tool board down and lay the wrench into the yellow cradle.</figcaption></figure>
-      <figure><video src="videos/screwdriver_into_holder.mp4" poster="posters/screwdriver_into_holder.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Hold the tool block and stand the screwdriver in the hole with the teal ring.</figcaption></figure>
-      <figure><video src="videos/cup_into_holder.mp4" poster="posters/cup_into_holder.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Hold the wooden holder and nest the cup inside it.</figcaption></figure>
-      <figure><video src="videos/block_on_pins.mp4" poster="posters/block_on_pins.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Press the tooling plate down and seat the block on its two locating pins.</figcaption></figure>
-      <figure><video src="videos/tag_on_peg.mp4" poster="posters/tag_on_peg.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Hold the stand by its post and hang the tag on its peg through the hole.</figcaption></figure>
-      <figure><video src="videos/hanger_on_rail.mp4" poster="posters/hanger_on_rail.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Hold the rack by its end post and hang the clip over the rail between the red dots.</figcaption></figure>
-      <figure><video src="videos/join_bars.mp4" poster="posters/join_bars.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Lift the socket bar with one hand and push the other bar's peg into its end with the other.</figcaption></figure>
-      <figure><video src="videos/sleeve_on_rod.mp4" poster="posters/sleeve_on_rod.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Lift the rod with one hand and slide the sleeve over its end with the other.</figcaption></figure>
-      <figure><video src="videos/tighten_bottle_cap.mp4" poster="posters/tighten_bottle_cap.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Hold the jar and screw its cap down tight.</figcaption></figure>
-      <figure><video src="videos/tighten_nut.mp4" poster="posters/tighten_nut.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Hold the workpiece and run the nut down its stud until it is tight.</figcaption></figure>
-      </div>
+      <article>
+        <p>Hold the motherboard by its I/O block and insert the graphics card into its slot.</p>
+        <div class="row n3">
+          <figure><video src="videos/insert_gpu.mp4" poster="posters/insert_gpu.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, front view</figcaption></figure>
+          <figure><video src="desk/insert_gpu.mp4" poster="desk/insert_gpu.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, desk view</figcaption></figure>
+          <figure><video src="human/insert_gpu.mp4" poster="human/insert_gpu.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Human demonstration, generated</figcaption></figure>
+        </div>
+      </article>
+      <article>
+        <p>Hold the motherboard by its I/O block and insert the memory module into its slot.</p>
+        <div class="row n3">
+          <figure><video src="videos/insert_ram.mp4" poster="posters/insert_ram.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, front view</figcaption></figure>
+          <figure><video src="desk/insert_ram.mp4" poster="desk/insert_ram.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, desk view</figcaption></figure>
+          <figure><video src="human/insert_ram.mp4" poster="human/insert_ram.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Human demonstration, generated</figcaption></figure>
+        </div>
+      </article>
+      <article>
+        <p>Hold the wooden block and insert the round peg into the hole with the red ring.</p>
+        <div class="row n3">
+          <figure><video src="videos/peg_round.mp4" poster="posters/peg_round.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, front view</figcaption></figure>
+          <figure><video src="desk/peg_round.mp4" poster="desk/peg_round.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, desk view</figcaption></figure>
+          <figure><video src="human/peg_round.mp4" poster="human/peg_round.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Human demonstration, generated</figcaption></figure>
+        </div>
+      </article>
+      <article>
+        <p>Hold the beam at its far end and insert the square peg into the mortise by the orange stripe.</p>
+        <div class="row n3">
+          <figure><video src="videos/peg_square.mp4" poster="posters/peg_square.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, front view</figcaption></figure>
+          <figure><video src="desk/peg_square.mp4" poster="desk/peg_square.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, desk view</figcaption></figure>
+          <figure><video src="human/peg_square.mp4" poster="human/peg_square.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Human demonstration, generated</figcaption></figure>
+        </div>
+      </article>
+      <article>
+        <p>Hold the power strip and push the two-pin plug into the socket by the orange stripe.</p>
+        <div class="row n3">
+          <figure><video src="videos/plug_2pin.mp4" poster="posters/plug_2pin.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, front view</figcaption></figure>
+          <figure><video src="desk/plug_2pin.mp4" poster="desk/plug_2pin.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, desk view</figcaption></figure>
+          <figure><video src="human/plug_2pin.mp4" poster="human/plug_2pin.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Human demonstration, generated</figcaption></figure>
+        </div>
+      </article>
+      <article>
+        <p>Hold the hub and plug the USB connector into the port with the pink dot.</p>
+        <div class="row n3">
+          <figure><video src="videos/plug_usb.mp4" poster="posters/plug_usb.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, front view</figcaption></figure>
+          <figure><video src="desk/plug_usb.mp4" poster="desk/plug_usb.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, desk view</figcaption></figure>
+          <figure><video src="human/plug_usb.mp4" poster="human/plug_usb.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Human demonstration, generated</figcaption></figure>
+        </div>
+      </article>
+      <article>
+        <p>Hold the motor housing and slide the gear onto its shaft.</p>
+        <div class="row n3">
+          <figure><video src="videos/gear_on_shaft.mp4" poster="posters/gear_on_shaft.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, front view</figcaption></figure>
+          <figure><video src="desk/gear_on_shaft.mp4" poster="desk/gear_on_shaft.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, desk view</figcaption></figure>
+          <figure><video src="human/gear_on_shaft.mp4" poster="human/gear_on_shaft.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Human demonstration, generated</figcaption></figure>
+        </div>
+      </article>
+      <article>
+        <p>Hold the spool rack at its far end and drop the tape spool onto the spindle second from the end of the rack.</p>
+        <div class="row n3">
+          <figure><video src="videos/spool_on_spindle.mp4" poster="posters/spool_on_spindle.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, front view</figcaption></figure>
+          <figure><video src="desk/spool_on_spindle.mp4" poster="desk/spool_on_spindle.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, desk view</figcaption></figure>
+          <figure><video src="human/spool_on_spindle.mp4" poster="human/spool_on_spindle.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Human demonstration, generated</figcaption></figure>
+        </div>
+      </article>
+      <article>
+        <p>Press the baseplate down and press the brick onto its purple studs.</p>
+        <div class="row n3">
+          <figure><video src="videos/brick_on_plate.mp4" poster="posters/brick_on_plate.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, front view</figcaption></figure>
+          <figure><video src="desk/brick_on_plate.mp4" poster="desk/brick_on_plate.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, desk view</figcaption></figure>
+          <figure><video src="human/brick_on_plate.mp4" poster="human/brick_on_plate.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Human demonstration, generated</figcaption></figure>
+        </div>
+      </article>
+      <article>
+        <p>Press the baseplate down and stack the small brick on one end of the green brick.</p>
+        <div class="row n3">
+          <figure><video src="videos/brick_stack.mp4" poster="posters/brick_stack.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, front view</figcaption></figure>
+          <figure><video src="desk/brick_stack.mp4" poster="desk/brick_stack.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, desk view</figcaption></figure>
+          <figure><video src="human/brick_stack.mp4" poster="human/brick_stack.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Human demonstration, generated</figcaption></figure>
+        </div>
+      </article>
+      <article>
+        <p>Hold the pan by its handle and put the lid on.</p>
+        <div class="row n3">
+          <figure><video src="videos/lid_on_pot.mp4" poster="posters/lid_on_pot.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, front view</figcaption></figure>
+          <figure><video src="desk/lid_on_pot.mp4" poster="desk/lid_on_pot.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, desk view</figcaption></figure>
+          <figure><video src="human/lid_on_pot.mp4" poster="human/lid_on_pot.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Human demonstration, generated</figcaption></figure>
+        </div>
+      </article>
+      <article>
+        <p>Hold the bottle and press the cap onto its neck.</p>
+        <div class="row n3">
+          <figure><video src="videos/cap_on_bottle.mp4" poster="posters/cap_on_bottle.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, front view</figcaption></figure>
+          <figure><video src="desk/cap_on_bottle.mp4" poster="desk/cap_on_bottle.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, desk view</figcaption></figure>
+          <figure><video src="human/cap_on_bottle.mp4" poster="human/cap_on_bottle.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Human demonstration, generated</figcaption></figure>
+        </div>
+      </article>
+      <article>
+        <p>Hold the console and slide the cartridge into its slot until it stops.</p>
+        <div class="row n3">
+          <figure><video src="videos/cartridge_into_dock.mp4" poster="posters/cartridge_into_dock.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, front view</figcaption></figure>
+          <figure><video src="desk/cartridge_into_dock.mp4" poster="desk/cartridge_into_dock.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, desk view</figcaption></figure>
+          <figure><video src="human/cartridge_into_dock.mp4" poster="human/cartridge_into_dock.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Human demonstration, generated</figcaption></figure>
+        </div>
+      </article>
+      <article>
+        <p>Hold the little cabinet and push the drawer into it by its pull tab.</p>
+        <div class="row n3">
+          <figure><video src="videos/drawer_into_frame.mp4" poster="posters/drawer_into_frame.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, front view</figcaption></figure>
+          <figure><video src="desk/drawer_into_frame.mp4" poster="desk/drawer_into_frame.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, desk view</figcaption></figure>
+          <figure><video src="human/drawer_into_frame.mp4" poster="human/drawer_into_frame.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Human demonstration, generated</figcaption></figure>
+        </div>
+      </article>
+      <article>
+        <p>Press the tool board down and lay the wrench into the yellow cradle.</p>
+        <div class="row n3">
+          <figure><video src="videos/wrench_into_cradle.mp4" poster="posters/wrench_into_cradle.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, front view</figcaption></figure>
+          <figure><video src="desk/wrench_into_cradle.mp4" poster="desk/wrench_into_cradle.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, desk view</figcaption></figure>
+          <figure><video src="human/wrench_into_cradle.mp4" poster="human/wrench_into_cradle.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Human demonstration, generated</figcaption></figure>
+        </div>
+      </article>
+      <article>
+        <p>Hold the tool block and stand the screwdriver in the hole with the teal ring.</p>
+        <div class="row n3">
+          <figure><video src="videos/screwdriver_into_holder.mp4" poster="posters/screwdriver_into_holder.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, front view</figcaption></figure>
+          <figure><video src="desk/screwdriver_into_holder.mp4" poster="desk/screwdriver_into_holder.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, desk view</figcaption></figure>
+          <figure><video src="human/screwdriver_into_holder.mp4" poster="human/screwdriver_into_holder.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Human demonstration, generated</figcaption></figure>
+        </div>
+      </article>
+      <article>
+        <p>Hold the wooden holder and nest the cup inside it.</p>
+        <div class="row n3">
+          <figure><video src="videos/cup_into_holder.mp4" poster="posters/cup_into_holder.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, front view</figcaption></figure>
+          <figure><video src="desk/cup_into_holder.mp4" poster="desk/cup_into_holder.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, desk view</figcaption></figure>
+          <figure><video src="human/cup_into_holder.mp4" poster="human/cup_into_holder.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Human demonstration, generated</figcaption></figure>
+        </div>
+      </article>
+      <article>
+        <p>Press the tooling plate down and seat the block on its two locating pins.</p>
+        <div class="row n3">
+          <figure><video src="videos/block_on_pins.mp4" poster="posters/block_on_pins.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, front view</figcaption></figure>
+          <figure><video src="desk/block_on_pins.mp4" poster="desk/block_on_pins.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, desk view</figcaption></figure>
+          <figure><video src="human/block_on_pins.mp4" poster="human/block_on_pins.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Human demonstration, generated</figcaption></figure>
+        </div>
+      </article>
+      <article>
+        <p>Hold the stand by its post and hang the tag on its peg through the hole.</p>
+        <div class="row n3">
+          <figure><video src="videos/tag_on_peg.mp4" poster="posters/tag_on_peg.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, front view</figcaption></figure>
+          <figure><video src="desk/tag_on_peg.mp4" poster="desk/tag_on_peg.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, desk view</figcaption></figure>
+          <figure><video src="human/tag_on_peg.mp4" poster="human/tag_on_peg.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Human demonstration, generated</figcaption></figure>
+        </div>
+      </article>
+      <article>
+        <p>Hold the rack by its end post and hang the clip over the rail between the red dots.</p>
+        <div class="row n3">
+          <figure><video src="videos/hanger_on_rail.mp4" poster="posters/hanger_on_rail.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, front view</figcaption></figure>
+          <figure><video src="desk/hanger_on_rail.mp4" poster="desk/hanger_on_rail.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, desk view</figcaption></figure>
+          <figure><video src="human/hanger_on_rail.mp4" poster="human/hanger_on_rail.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Human demonstration, generated</figcaption></figure>
+        </div>
+      </article>
+      <article>
+        <p>Lift the socket bar with one hand and push the other bar's peg into its end with the other.</p>
+        <div class="row n3">
+          <figure><video src="videos/join_bars.mp4" poster="posters/join_bars.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, front view</figcaption></figure>
+          <figure><video src="desk/join_bars.mp4" poster="desk/join_bars.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, desk view</figcaption></figure>
+          <figure><video src="human/join_bars.mp4" poster="human/join_bars.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Human demonstration, generated</figcaption></figure>
+        </div>
+      </article>
+      <article>
+        <p>Lift the rod with one hand and slide the sleeve over its end with the other.</p>
+        <div class="row n3">
+          <figure><video src="videos/sleeve_on_rod.mp4" poster="posters/sleeve_on_rod.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, front view</figcaption></figure>
+          <figure><video src="desk/sleeve_on_rod.mp4" poster="desk/sleeve_on_rod.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, desk view</figcaption></figure>
+          <figure><video src="human/sleeve_on_rod.mp4" poster="human/sleeve_on_rod.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Human demonstration, generated</figcaption></figure>
+        </div>
+      </article>
+      <article>
+        <p>Hold the jar and screw its cap down tight.</p>
+        <div class="row n3">
+          <figure><video src="videos/tighten_bottle_cap.mp4" poster="posters/tighten_bottle_cap.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, front view</figcaption></figure>
+          <figure><video src="desk/tighten_bottle_cap.mp4" poster="desk/tighten_bottle_cap.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, desk view</figcaption></figure>
+          <figure><video src="human/tighten_bottle_cap.mp4" poster="human/tighten_bottle_cap.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Human demonstration, generated</figcaption></figure>
+        </div>
+      </article>
+      <article>
+        <p>Hold the workpiece and run the nut down its stud until it is tight.</p>
+        <div class="row n3">
+          <figure><video src="videos/tighten_nut.mp4" poster="posters/tighten_nut.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, front view</figcaption></figure>
+          <figure><video src="desk/tighten_nut.mp4" poster="desk/tighten_nut.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, desk view</figcaption></figure>
+          <figure><video src="human/tighten_nut.mp4" poster="human/tighten_nut.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Human demonstration, generated</figcaption></figure>
+        </div>
+      </article>
     </section>
     <section>
       <h2>Distractor</h2>
-      <div class="grid">
-      <figure><video src="videos/pick_brick_color.mp4" poster="posters/pick_brick_color.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Press the baseplate down and stack the yellow brick on one end of the white brick.</figcaption></figure>
-      <figure><video src="videos/place_brick_color.mp4" poster="posters/place_brick_color.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Press the baseplate down and press the blue brick onto its white studs.</figcaption></figure>
-      <figure><video src="videos/gear_color.mp4" poster="posters/gear_color.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Hold the motor housing and slide the green gear onto its shaft.</figcaption></figure>
-      <figure><video src="videos/cap_color.mp4" poster="posters/cap_color.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Hold the bottle and press the orange cap onto its neck.</figcaption></figure>
-      <figure><video src="videos/peg_shape.mp4" poster="posters/peg_shape.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Hold the wooden block and insert the round peg into the hole that fits it.</figcaption></figure>
-      <figure><video src="videos/plug_type.mp4" poster="posters/plug_type.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Hold the power strip and push the USB connector into its USB port.</figcaption></figure>
-      </div>
+      <article>
+        <p>Press the baseplate down and stack the yellow brick on one end of the white brick.</p>
+        <div class="row n3">
+          <figure><video src="videos/pick_brick_color.mp4" poster="posters/pick_brick_color.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, front view</figcaption></figure>
+          <figure><video src="desk/pick_brick_color.mp4" poster="desk/pick_brick_color.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, desk view</figcaption></figure>
+          <figure><video src="human/pick_brick_color.mp4" poster="human/pick_brick_color.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Human demonstration, generated</figcaption></figure>
+        </div>
+      </article>
+      <article>
+        <p>Press the baseplate down and press the blue brick onto its white studs.</p>
+        <div class="row n3">
+          <figure><video src="videos/place_brick_color.mp4" poster="posters/place_brick_color.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, front view</figcaption></figure>
+          <figure><video src="desk/place_brick_color.mp4" poster="desk/place_brick_color.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, desk view</figcaption></figure>
+          <figure><video src="human/place_brick_color.mp4" poster="human/place_brick_color.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Human demonstration, generated</figcaption></figure>
+        </div>
+      </article>
+      <article>
+        <p>Hold the motor housing and slide the green gear onto its shaft.</p>
+        <div class="row n3">
+          <figure><video src="videos/gear_color.mp4" poster="posters/gear_color.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, front view</figcaption></figure>
+          <figure><video src="desk/gear_color.mp4" poster="desk/gear_color.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, desk view</figcaption></figure>
+          <figure><video src="human/gear_color.mp4" poster="human/gear_color.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Human demonstration, generated</figcaption></figure>
+        </div>
+      </article>
+      <article>
+        <p>Hold the bottle and press the orange cap onto its neck.</p>
+        <div class="row n3">
+          <figure><video src="videos/cap_color.mp4" poster="posters/cap_color.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, front view</figcaption></figure>
+          <figure><video src="desk/cap_color.mp4" poster="desk/cap_color.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, desk view</figcaption></figure>
+          <figure><video src="human/cap_color.mp4" poster="human/cap_color.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Human demonstration, generated</figcaption></figure>
+        </div>
+      </article>
+      <article>
+        <p>Hold the wooden block and insert the round peg into the hole that fits it.</p>
+        <div class="row n3">
+          <figure><video src="videos/peg_shape.mp4" poster="posters/peg_shape.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, front view</figcaption></figure>
+          <figure><video src="desk/peg_shape.mp4" poster="desk/peg_shape.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, desk view</figcaption></figure>
+          <figure><video src="human/peg_shape.mp4" poster="human/peg_shape.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Human demonstration, generated</figcaption></figure>
+        </div>
+      </article>
+      <article>
+        <p>Hold the power strip and push the USB connector into its USB port.</p>
+        <div class="row n3">
+          <figure><video src="videos/plug_type.mp4" poster="posters/plug_type.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, front view</figcaption></figure>
+          <figure><video src="desk/plug_type.mp4" poster="desk/plug_type.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, desk view</figcaption></figure>
+          <figure><video src="human/plug_type.mp4" poster="human/plug_type.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Human demonstration, generated</figcaption></figure>
+        </div>
+      </article>
     </section>
     <section>
       <h2>Multi-step</h2>
-      <div class="grid">
-      <figure><video src="videos/ram_then_gpu.mp4" poster="posters/ram_then_gpu.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Hold the motherboard by its I/O block, insert the memory module, then the graphics card.</figcaption></figure>
-      <figure><video src="videos/two_gears.mp4" poster="posters/two_gears.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Hold the gearbox and put one gear on each shaft, the end shaft first.</figcaption></figure>
-      <figure><video src="videos/pegs_both.mp4" poster="posters/pegs_both.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Hold the wooden block, insert the round peg into its hole, then the square peg into its hole.</figcaption></figure>
-      <figure><video src="videos/plug_then_usb.mp4" poster="posters/plug_then_usb.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Hold the power strip, push the two-pin plug into the first socket, then the USB connector into the USB port.</figcaption></figure>
-      <figure><video src="videos/bricks_two.mp4" poster="posters/bricks_two.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Press the baseplate down, press the teal brick onto its white studs, then stack the green brick on one end of it.</figcaption></figure>
-      <figure><video src="videos/tools_home.mp4" poster="posters/tools_home.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Press the tool board down, lay the wrench into its cradle, then stand the screwdriver in its block.</figcaption></figure>
-      <figure><video src="videos/cube_then_lid.mp4" poster="posters/cube_then_lid.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Hold the pan by its handle, drop the cube into it, then put the lid on.</figcaption></figure>
-      </div>
+      <article>
+        <p>Hold the motherboard by its I/O block, insert the memory module, then the graphics card.</p>
+        <div class="row n3">
+          <figure><video src="videos/ram_then_gpu.mp4" poster="posters/ram_then_gpu.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, front view</figcaption></figure>
+          <figure><video src="desk/ram_then_gpu.mp4" poster="desk/ram_then_gpu.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, desk view</figcaption></figure>
+          <figure><video src="human/ram_then_gpu.mp4" poster="human/ram_then_gpu.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Human demonstration, generated</figcaption></figure>
+        </div>
+      </article>
+      <article>
+        <p>Hold the gearbox and put one gear on each shaft, the end shaft first.</p>
+        <div class="row n3">
+          <figure><video src="videos/two_gears.mp4" poster="posters/two_gears.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, front view</figcaption></figure>
+          <figure><video src="desk/two_gears.mp4" poster="desk/two_gears.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, desk view</figcaption></figure>
+          <figure><video src="human/two_gears.mp4" poster="human/two_gears.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Human demonstration, generated</figcaption></figure>
+        </div>
+      </article>
+      <article>
+        <p>Hold the wooden block, insert the round peg into its hole, then the square peg into its hole.</p>
+        <div class="row n3">
+          <figure><video src="videos/pegs_both.mp4" poster="posters/pegs_both.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, front view</figcaption></figure>
+          <figure><video src="desk/pegs_both.mp4" poster="desk/pegs_both.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, desk view</figcaption></figure>
+          <figure><video src="human/pegs_both.mp4" poster="human/pegs_both.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Human demonstration, generated</figcaption></figure>
+        </div>
+      </article>
+      <article>
+        <p>Hold the power strip, push the two-pin plug into the first socket, then the USB connector into the USB port.</p>
+        <div class="row n3">
+          <figure><video src="videos/plug_then_usb.mp4" poster="posters/plug_then_usb.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, front view</figcaption></figure>
+          <figure><video src="desk/plug_then_usb.mp4" poster="desk/plug_then_usb.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, desk view</figcaption></figure>
+          <figure><video src="human/plug_then_usb.mp4" poster="human/plug_then_usb.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Human demonstration, generated</figcaption></figure>
+        </div>
+      </article>
+      <article>
+        <p>Press the baseplate down, press the teal brick onto its white studs, then stack the green brick on one end of it.</p>
+        <div class="row n3">
+          <figure><video src="videos/bricks_two.mp4" poster="posters/bricks_two.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, front view</figcaption></figure>
+          <figure><video src="desk/bricks_two.mp4" poster="desk/bricks_two.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, desk view</figcaption></figure>
+          <figure><video src="human/bricks_two.mp4" poster="human/bricks_two.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Human demonstration, generated</figcaption></figure>
+        </div>
+      </article>
+      <article>
+        <p>Press the tool board down, lay the wrench into its cradle, then stand the screwdriver in its block.</p>
+        <div class="row n3">
+          <figure><video src="videos/tools_home.mp4" poster="posters/tools_home.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, front view</figcaption></figure>
+          <figure><video src="desk/tools_home.mp4" poster="desk/tools_home.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, desk view</figcaption></figure>
+          <figure><video src="human/tools_home.mp4" poster="human/tools_home.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Human demonstration, generated</figcaption></figure>
+        </div>
+      </article>
+      <article>
+        <p>Hold the pan by its handle, drop the cube into it, then put the lid on.</p>
+        <div class="row n3">
+          <figure><video src="videos/cube_then_lid.mp4" poster="posters/cube_then_lid.jpg" width="854" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, front view</figcaption></figure>
+          <figure><video src="desk/cube_then_lid.mp4" poster="desk/cube_then_lid.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Robot, desk view</figcaption></figure>
+          <figure><video src="human/cube_then_lid.mp4" poster="human/cube_then_lid.jpg" width="640" height="480" muted loop playsinline controls preload="none"></video><figcaption>Human demonstration, generated</figcaption></figure>
+        </div>
+      </article>
     </section>
   </main>
   <script>
